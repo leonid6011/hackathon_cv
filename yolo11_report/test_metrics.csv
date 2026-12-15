@@ -1,0 +1,2 @@
+experiment,mAP50,mAP50_95,classification_macro_F1,matched_classes,end_to_end_macro_F1,mean_IoU_matched,mean_IoU_all_gt,matched_boxes,confidence
+baseline,0.18905404221810046,0.08946924482326495,0.6604938271604938,3,0.16682001150086256,0.7329241730093362,0.2781579692746276,63,0.25

@@ -1,0 +1,10 @@
+archive_sha256: c95ce0031e59b940f092d88baf7f4613cbd21f6003c7b35dc3f966b6d7b3b70d
+batch: 8
+confidence: 0.25
+epochs: 200
+experiment: baseline
+imgsz: 640
+patience: 25
+seed: 42
+torch: 2.14.1+cu130
+ultralytics: 8.3.228

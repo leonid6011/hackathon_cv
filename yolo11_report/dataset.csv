@@ -1,0 +1,4 @@
+split,total,used,excluded,corrosion,perforation,foreign_object,crack
+train,362,351,11,1131,3,70,74
+val,80,76,4,253,2,24,13
+test,81,75,6,113,5,5,43
