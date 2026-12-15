@@ -57,11 +57,27 @@
 
 ### Пять примеров ошибок
 
-На изображениях зелёная рамка показывает разметку, красная — предсказание модели.
+Зелёная рамка показывает ручную разметку, красная — предсказание модели.
 
-| Неточная рамка | Ложное срабатывание | Пропуск | Перепутан класс | Дубликат |
-|---|---|---|---|---|
-| [![Неточная рамка](yolo11_report/error_examples/case_1.jpg)](yolo11_report/error_examples/case_1.jpg) | [![Ложное срабатывание](yolo11_report/error_examples/case_2.jpg)](yolo11_report/error_examples/case_2.jpg) | [![Пропуск](yolo11_report/error_examples/case_3.jpg)](yolo11_report/error_examples/case_3.jpg) | [![Перепутан класс](yolo11_report/error_examples/case_4.jpg)](yolo11_report/error_examples/case_4.jpg) | [![Дубликат](yolo11_report/error_examples/case_5.jpg)](yolo11_report/error_examples/case_5.jpg) |
+#### 1. Неточная рамка
+
+![Неточная рамка](yolo11_report/error_examples/case_1.jpg)
+
+#### 2. Ложное срабатывание
+
+![Ложное срабатывание](yolo11_report/error_examples/case_2.jpg)
+
+#### 3. Пропуск
+
+![Пропуск](yolo11_report/error_examples/case_3.jpg)
+
+#### 4. Перепутан класс
+
+![Перепутан класс](yolo11_report/error_examples/case_4.jpg)
+
+#### 5. Дубликат
+
+![Дубликат](yolo11_report/error_examples/case_5.jpg)
 
 ### Проверка устойчивости
 
