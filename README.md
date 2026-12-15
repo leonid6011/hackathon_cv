@@ -1,4 +1,4 @@
-#CV Engineer — AI-Based Telecom Infrastructure Defect Detection
+# CV Engineer — AI-Based Telecom Infrastructure Defect Detection
 
 **Команда № 33 «Симки МТС»**
 
@@ -13,7 +13,7 @@
 
 1. Откройте [demo.ipynb](demo.ipynb) и выполните ячейки подготовки.
 2. При запросе загрузите [best.pt](best.pt) из корня репозитория.
-3. Проверьте встроенный пример или загрузите свою фотографию в последней ячейке.
+3. Загрузите свою фотографию в последней ячейке.
 
 Демо работает на CPU или GPU. Оно использует вход 640 px и порог уверенности 0,25. Загружать датасет и обучать модель для показа не требуется.
 
@@ -21,7 +21,7 @@
 
 1. Откройте [train_yolo11.ipynb](train_yolo11.ipynb) и выберите среду с GPU.
 2. Нажмите «Выполнить все» и при запросе загрузите [dataset.zip](dataset.zip).
-3. В конце нажмите «Скачать архив результатов». Готовый отчёт последнего прогона доступен в [yolo11_report.zip](yolo11_report.zip).
+3. В конце нажмите «Скачать архив результатов». Отчёт последнего прогона доступен в [папке yolo11_report](yolo11_report/).
 
 В обучение вошёл 351 кадр, в валидацию — 76, в тест — 75. Кадры без подтверждённой разметки исключались. Модель дообучали с официальных весов `yolo11s.pt`, предобученных на COCO. Параметры запуска: вход 640 px, batch 8, seed 42, лимит 200 эпох, ранняя остановка после 25 эпох без улучшения на валидации. Лучшие веса сохранены на 82 эпохе, обучение завершилось на 107.
 
@@ -47,13 +47,13 @@
 
 ## Отчёт и иллюстрации
 
-В папке [report/](report/) собраны [метрики на тесте](report/test_metrics.csv), [метрики по классам](report/test_per_class.csv), [проверки устойчивости](report/robustness.csv) и [список ошибок](report/errors.csv).
+В папке [yolo11_report/](yolo11_report/) собраны [метрики на тесте](yolo11_report/test_metrics.csv), [метрики по классам](yolo11_report/test_per_class.csv), [проверки устойчивости](yolo11_report/robustness.csv) и [список ошибок](yolo11_report/errors.csv).
 
 ### График обучения
 
-[![График обучения YOLO11s](report/training_curves.png)](report/training_curves.png)
+[![График обучения YOLO11s](yolo11_report/training/baseline/results.png)](yolo11_report/training/baseline/results.png)
 
-[Матрица ошибок на тестовой выборке](report/confusion_matrix.png)
+[Матрица ошибок на тестовой выборке](yolo11_report/evaluation/final_test/confusion_matrix.png)
 
 ### Пять примеров ошибок
 
@@ -61,7 +61,7 @@
 
 | Неточная рамка | Ложное срабатывание | Пропуск | Перепутан класс | Дубликат |
 |---|---|---|---|---|
-| [![Неточная рамка](report/errors/case_1.jpg)](report/errors/case_1.jpg) | [![Ложное срабатывание](report/errors/case_2.jpg)](report/errors/case_2.jpg) | [![Пропуск](report/errors/case_3.jpg)](report/errors/case_3.jpg) | [![Перепутан класс](report/errors/case_4.jpg)](report/errors/case_4.jpg) | [![Дубликат](report/errors/case_5.jpg)](report/errors/case_5.jpg) |
+| [![Неточная рамка](yolo11_report/error_examples/case_1.jpg)](yolo11_report/error_examples/case_1.jpg) | [![Ложное срабатывание](yolo11_report/error_examples/case_2.jpg)](yolo11_report/error_examples/case_2.jpg) | [![Пропуск](yolo11_report/error_examples/case_3.jpg)](yolo11_report/error_examples/case_3.jpg) | [![Перепутан класс](yolo11_report/error_examples/case_4.jpg)](yolo11_report/error_examples/case_4.jpg) | [![Дубликат](yolo11_report/error_examples/case_5.jpg)](yolo11_report/error_examples/case_5.jpg) |
 
 ### Проверка устойчивости
 
